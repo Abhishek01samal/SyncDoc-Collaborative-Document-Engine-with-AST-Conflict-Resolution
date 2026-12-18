@@ -90,3 +90,4 @@ VITE_WS_URL=ws://localhost:4000/collab
 - Week 2: Yjs WebSocket sync + presence/cursors
 - Week 3: AST-to-HTML export + block-level editing updates
 - Week 4: Sanitization hardening, tests, polish
+# rec
